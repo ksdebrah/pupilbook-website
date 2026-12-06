@@ -418,6 +418,15 @@ footer.pbf{padding:56px 0 40px}
 .pbf a{color:inherit;text-decoration:none}
 .pbf ul a{display:inline-block;padding:8px 0;font-size:16px}
 .pbf a:hover{text-decoration:underline}
+.pbf-social{display:flex!important;flex-wrap:wrap;gap:8px 20px!important;margin-top:16px!important}
+.pbf-social a{display:inline-flex!important;align-items:center;gap:8px;min-height:44px;padding:0!important;font-size:15px!important}
+.pbf-social svg{flex:none}
+.pbf-schools{margin:0 0 44px;padding-bottom:36px;border-bottom:1px solid rgba(127,140,160,.3)}
+.pbf .pbf-schools ul{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}
+.pbf-schools li{display:flex;align-items:center;gap:16px}
+.pbf-schools img{width:112px;height:auto;background:#fff;border-radius:12px;padding:8px}
+.pbf-schools span{display:grid;font-size:14px;opacity:.85}
+.pbf-schools b{font-size:16px;opacity:1}
 .pbf-base{margin:36px 0 0;padding-top:20px;border-top:1px solid currentColor;border-color:rgba(127,140,160,.3);font-size:14px;opacity:.85}
 @media (max-width:900px){.pb-two{grid-template-columns:1fr}.pb-aside{position:static}.pbf-top{grid-template-columns:1fr 1fr}.pbf-about{grid-column:1/-1}}
 @media (max-width:560px){.pb-form{grid-template-columns:1fr}.pb-hero{padding:48px 0 28px}.pb-sec{padding:44px 0}}
@@ -443,7 +452,7 @@ footer.pbf{padding:56px 0 40px}
 <div class="pb-cards">
 <div class="pb-card"><h3>Our mission</h3><p>Give every basic school in Ghana clear, safe records of its pupils, fees and results, at a price any school can afford, so heads and proprietors spend their time on teaching, not paperwork.</p></div>
 <div class="pb-card"><h3>Made for Ghana</h3><p>Creche to JHS 3, the GES grading and BECE scale, cedis and pesewas, MoMo, canteen and bus money, and texts to parents. It works when the network drops and catches up by itself.</p></div>
-<div class="pb-card"><h3>One price, everything included</h3><p>GH₵3 per pupil per term. Every school gets every feature and every staff member can have a sign-in. <a href="../#pricing">See pricing</a>.</p></div>
+<div class="pb-card"><h3>Clear prices, everything included</h3><p>GH₵5 per pupil per term, or GH₵4 on a 3-year plan. Every school gets every feature and every staff member can have a sign-in. <a href="../#pricing">See pricing</a>.</p></div>
 </div></div></section>
 <section class="pb-sec"><div class="pb-in"><h2>What PupilBook is</h2>
 <div class="pb-cards">
@@ -468,11 +477,12 @@ var TEAM=[
 
 <footer class="pbf">
   <div class="pbf-in">
+    <section class="pbf-schools" aria-labelledby="pbf-sch"><h2 id="pbf-sch">Schools on PupilBook</h2><ul><li><img src="../img/schools/agape-academy.webp" width="160" height="114" alt="Agape Academy logo" loading="lazy"><span><b>Agape Academy</b>Jachie Pramso, Ashanti</span></li></ul></section>
     <div class="pbf-top">
-      <div class="pbf-about"><a class="brand" href="../" aria-label="PupilBook home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 13 Q15 9 24 14 L24 41 Q15 36 5 39 Z" fill="#5B7FB0"/><path d="M43 13 Q33 9 24 14 L24 41 Q33 36 43 39 Z" fill="#9CC0F0"/><circle cx="24" cy="6" r="3.5" fill="#F0BF5A"/></svg><span class="wm"><span class="wm-p">Pupil</span><span class="wm-b">Book</span></span></a><p>School management for private basic schools in Ghana: fees, registers, report cards and texts to parents.</p><p><a href="mailto:hello@pupilbook.com">hello@pupilbook.com</a></p></div>
+      <div class="pbf-about"><a class="brand" href="../" aria-label="PupilBook home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 13 Q15 9 24 14 L24 41 Q15 36 5 39 Z" fill="#5B7FB0"/><path d="M43 13 Q33 9 24 14 L24 41 Q33 36 43 39 Z" fill="#9CC0F0"/><circle cx="24" cy="6" r="3.5" fill="#F0BF5A"/></svg><span class="wm"><span class="wm-p">Pupil</span><span class="wm-b">Book</span></span></a><p>School management for private basic schools in Ghana: fees, registers, report cards and texts to parents.</p><p><a href="mailto:hello@pupilbook.com">hello@pupilbook.com</a></p><ul class="pbf-social" aria-label="PupilBook on social media"><li><a href="https://www.facebook.com/pupilbook" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.9-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg><span>Facebook</span></a></li><li><a href="https://www.instagram.com/pupilbookhq" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2"/></svg><span>Instagram</span></a></li></ul></div>
       <div class="pbf-col"><h2>PupilBook</h2><ul><li><a href="../#modules">Features</a></li><li><a href="../#pricing">Pricing</a></li><li><a href="../#faq">Questions</a></li><li><a href="../get-started/">Book a demo</a></li><li><a href="https://app.pupilbook.com">Sign in</a></li></ul></div><div class="pbf-col"><h2>Company</h2><ul><li><a href="../about/">About us</a></li><li><a href="../get-started/">Get started</a></li><li><a href="../partners/">Become a sales partner</a></li><li><a href="../#contact">Contact</a></li></ul></div><div class="pbf-col"><h2>Your data</h2><ul><li><a href="../privacy/">Privacy policy</a></li><li><a href="../terms/">Terms of service</a></li><li><a href="../data-deletion/">Delete your data</a></li></ul></div>
     </div>
-    <p class="pbf-base">© <span id="yr">2026</span> PupilBook. Photos from <a href="https://unsplash.com">Unsplash</a>.</p>
+    <p class="pbf-base">© <span id="yr">2026</span> PupilBook.</p>
   </div>
 </footer>
 
